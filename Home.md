@@ -7,15 +7,15 @@ Valentin est très intéressé par l'univers de la 3D et la réalité virtuelle.
 
 ## Sujet de notre projet
 
-Le but de notre projet est de recréer le jeu pierre, feuille, ciseaux en version totalement virtuelle. Le principe de notre jeu est que le joueur est plongé totalement dans un univers virtuel dans lequel des pierres, feuilles et des ciseaux vont venir "l'attaquer". Pour se défendre, le joueur doit faire les gestes pierre, feuille ou ciseau avec sa main pour détruire les objets avant qu'il ne se fasse toucher. S'il se fait toucher trois fois, le joueur à perdu et son score et remis à 0. 
+Le but de notre projet est de recréer le jeu pierre, feuille, ciseaux en version totalement virtuelle. Le principe de notre jeu est que le joueur est plongé totalement dans un univers virtuel dans lequel des pierres, feuilles et des ciseaux vont venir "l'attaquer". Pour se défendre, le joueur doit faire les gestes pierre, feuille ou ciseaux avec sa main pour détruire les objets avant qu'il ne se fasse toucher. S'il se fait toucher trois fois, le joueur a perdu et son score est remis à 0. 
 
 ## Contributions passées
 
-Valentin : Importation des assets pour la détection des main, création des différentes position des main à reconnaître et attribution des position des mains à la fonction qui doit détruire les objets concernés. 
+Valentin : Importation des assets pour la détection des mains, création des différentes positions des mains à reconnaître et attribution des position des mains à la fonction qui doit détruire les objets concernés. 
 
-Clara:
+Clara: Création de l'apparition aléatoire des prefabs, lien avec le mouvement des prefabs et la destruction des objets.
 
-Julien:
+Julien: Création des prefabs de base, développement de la fonction des mouvements des prefabs et de la fonction de destruction des objets via des touches de clavier.
 
 Nathan: 
 
@@ -23,8 +23,8 @@ Nathan:
 
 Valentin : mettre en place un compteur pour le score et créer des assets ou des décors pour l'univers virtuel. Personnalisation des mains du joueur.
 
-Clara:
+Clara: Designer l'environnement des niveaux, mettre en place les assets et définir la difficulté des différents niveaux.
 
-Julien:
+Julien: Choisir et implémenter les sons et les musiques. Gérer la difficulté croissante entre chaque niveau.
 
 Nathan:
