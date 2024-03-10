@@ -22,3 +22,9 @@ Nathan:
 ## Contributions futures
 
 Valentin : mettre en place un compteur pour le score et créer des assets ou des décors pour l'univers virtuel. Personnalisation des mains du joueur.
+
+Clara:
+
+Julien:
+
+Nathan:
