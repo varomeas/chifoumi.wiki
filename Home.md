@@ -17,7 +17,7 @@ Clara: Création de l'apparition aléatoire des prefabs, lien avec le mouvement 
 
 Julien: Création des prefabs de base, développement de la fonction des mouvements des prefabs et de la fonction de destruction des objets via des touches de clavier.
 
-Nathan: 
+Nathan: Pas encore de contribution
 
 ## Contributions futures
 
@@ -27,4 +27,4 @@ Clara: Designer l'environnement des niveaux, mettre en place les assets et défi
 
 Julien: Choisir et implémenter les sons et les musiques. Gérer la difficulté croissante entre chaque niveau.
 
-Nathan:
+Nathan: Aider sur la mise en place des niveaux et ajouter un système de difficultés
