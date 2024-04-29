@@ -28,3 +28,20 @@ Clara: Designer l'environnement des niveaux, mettre en place les assets et défi
 Julien: Choisir et implémenter les sons et les musiques. Gérer la difficulté croissante entre chaque niveau.
 
 Nathan: Aider sur la mise en place des niveaux et ajouter un système de difficultés
+
+## Introduction
+
+L'application Chifoumi est est un jeu de réalité virtuel disponible uniquement sur casques VR. C'est une reprise du jeu très connu pierre, feuille, ciseaux dans un univers totalement virtuel. Le joueur est en capacité de voir ses mains dans le jeu et des projectiles qui sont des pierres, des feuilles et des ciseaux foncent dans sa direction. Le joueur doit détruire les objets qui s'approchent de lui en faisait simplement le signe "contraire" de l'objet qui s'approche de lui. Si le joueur est touché trop de fois, la partie se termine. Attention! Plus la partie avance et plus les objets se déplacent rapidement. 
+
+## Fonctionnalités de l'application
+
+- Création des préfabs et hitbox 
+- Spawner aléatoire
+- Mouvement et accélération des objets
+- Détection des gestes du joueur
+- Conditions d’échec du joueur
+- Calcul du score et des combos
+- Interface UI
+- Level design
+- Musiques et sons
+- (commentaires de performances)
